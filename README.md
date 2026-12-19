@@ -1,0 +1,1 @@
+﻿# KrishiGateway - Laxnar AI Innovations
